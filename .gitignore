@@ -1,7 +1,2 @@
-__pycache__/
-*.pyc
-venv/
-.venv/
-.env
 database.db
-.DS_Store
+*.db
