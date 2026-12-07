@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Student Login | CampusCare{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <p>STUDENT PORTAL</p>
+    <h1>Welcome Back!</h1>
+    <p>Login to access your CampusCare dashboard.</p>
+</section>
+
+<div class="container">
+    <div class="card">
+        <h2>Student Login</h2>
+
+        <form action="/student-login" method="POST">
+            <label>Email Address</label>
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter your registered email"
+                required
+            >
+
+            <label>Password</label>
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login to Dashboard →</button>
+        </form>
+
+        <p>New student? <a href="/#services">Create an Account</a></p>
+    </div>
+</div>
+
+{% endblock %}
